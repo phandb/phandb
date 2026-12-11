@@ -9,8 +9,7 @@ Experienced technology professional with 10+ years supporting Texas state govern
 * PHP, Laravel, WordPress
 * Java, Spring Boot
 * JavaScript, HTML5, CSS3
-* ASP.NET MVC, C#
-* Python, Pandas
+* ASP.NET MVC, C#  
 * SQL, MySQL, Microsoft Access
 * REST APIs
 * Git and GitHub
