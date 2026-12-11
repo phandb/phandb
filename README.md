@@ -1,6 +1,6 @@
 # Hi, I'm Dalton Phan 👋
 
-## Software Developer | Web Developer | Systems Analyst
+## Systems Analyst
 
 Experienced technology professional with 10+ years supporting Texas state government systems, business applications, data automation, and web development projects.
 
